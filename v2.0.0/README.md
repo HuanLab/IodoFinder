@@ -1,6 +1,6 @@
 # IodoFinder 2.0.0
 
-A modular implementation of the [HuanLab IodoFinder workflow](https://github.com/HuanLab/IodoFinder), retaining the existing trained-model feature definitions for negative and positive ionization. All new source, configuration, documentation and results live under this directory. Existing raw data and model files are referenced rather than copied.
+A modular implementation of the [HuanLab IodoFinder workflow](https://github.com/HuanLab/IodoFinder), retaining the existing trained-model feature definitions for negative and positive ionization. All new source, configuration, documentation and results live under this directory. Both trained models are included in `models/`; raw data remains external.
 
 ## Layout
 
@@ -9,6 +9,7 @@ v2.0.0/
   pyproject.toml          Package metadata, dependencies and CLI
   environment.yml        Environment for the supplied legacy models
   examples/              Portable JSON configs and sample-map example
+  models/                Supplied negative- and positive-mode trained models
   src/iodofinder/
     config.py            Configuration validation
     io.py                Feature CSV validation and sample mapping
@@ -54,7 +55,7 @@ Or run the included local demo:
 python -m iodofinder --config examples/demo.json
 ```
 
-Paths in JSON resolve relative to the JSON file, independent of your working directory. Change `mode` to `P` and select the positive model for positive ionization. Every run requires a fresh output directory to avoid overwriting results. `--debug` includes exception tracebacks.
+Paths in JSON resolve relative to the JSON file, independent of your working directory. For positive ionization, change `mode` to `P` and `model` to `../models/positive_model_on_all_train.pkl` in an example config, and select positive-mode input data. Every run requires a fresh output directory to avoid overwriting results. `--debug` includes exception tracebacks.
 
 ### Input contract
 

@@ -1,7 +1,7 @@
 {
   "feature_table": "../../HILIC_ESI-_mzml/HILIC-_Iodofinder_input_20261218_TH.csv",
   "raw_directory": "../../HILIC_ESI-_mzml",
-  "model": "../../negative_model_on_all_train.pkl",
+  "model": "../models/negative_model_on_all_train.pkl",
   "output_directory": "../results/hilic-negative",
   "mode": "N",
   "rt_tolerance": 0.2,
