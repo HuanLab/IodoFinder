@@ -26,16 +26,16 @@ v2.0.0/
 
 ## Install on Windows
 
-Run in a PowerShell terminal, not the Python `>>>` prompt:
+Open a terminal in the cloned repository's root folder. Use Anaconda Prompt, or PowerShell with Conda initialized, and run:
 
 ```powershell
-cd "C:\Users\Tao Huan\Code\Iodofinder_serumtest\v2.0.0"
+cd v2.0.0
 conda env create -f environment.yml
 conda activate iodofinder-v2
 python -m pip install --no-deps --no-build-isolation -e .
 ```
 
-If `conda` is unavailable in PowerShell, run these commands in Anaconda Prompt instead (use `cd /d` there). Select the `iodofinder-v2` Python interpreter in VS Code.
+If `conda` is unavailable in PowerShell, use Anaconda Prompt. Run these commands in the terminal, not the Python `>>>` prompt. Select the `iodofinder-v2` Python interpreter in VS Code.
 
 The supplied negative model reports scikit-learn **1.5.1**. It fails to deserialize under the existing Python 3.13 / scikit-learn 1.10 environment. Use Python 3.11 with the environment above for these artifacts. Do not upgrade scikit-learn independently of a serialized model; newly trained models should record their training dependencies. Load only trusted model files: joblib/pickle loading can execute code.
 
