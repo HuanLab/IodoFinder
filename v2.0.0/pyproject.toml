@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iodofinder"
+version = "2.0.0"
+description = "Modular recognition and annotation of iodinated LC-MS/MS features"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "pyteomics>=4.7", "psims>=1.3", "lxml>=4.9", "joblib>=1.3", "scikit-learn>=1.3"]
+
+[project.scripts]
+iodofinder = "iodofinder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

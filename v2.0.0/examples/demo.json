@@ -1,0 +1,7 @@
+{
+  "feature_table": "../../demo/I_neg_3MB.csv",
+  "raw_directory": "../../demo",
+  "model": "../models/negative_model_on_all_train.pkl",
+  "output_directory": "../results/demo",
+  "mode": "N"
+}
